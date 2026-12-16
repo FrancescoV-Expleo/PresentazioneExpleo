@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme{--font-sans:"Inter Variable",sans-serif;--font-display:"Montserrat Variable",sans-serif;--color-brand:#6a47c9;--color-ink:#07081a}
+html{scroll-snap-type:y mandatory;background:var(--color-ink)}
+@media(max-width:1023px),(max-height:699px){html{scroll-snap-type:y proximity}}
+h1,h2,h3,.num{font-family:var(--font-display);letter-spacing:-.02em}
+.slide{position:relative;min-height:100svh;scroll-snap-align:start;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:3.5rem clamp(1.25rem,6vw,6rem)}
+.dark-s{background:radial-gradient(ellipse at 80% 0,#2a1c66,var(--color-ink) 60%);color:#fff}
+.light-s{background:#f5f5f7;color:var(--color-ink)}
+.card{border-radius:1.25rem;padding:1.1rem 1.3rem;background:#8b7cf61a;border:1px solid #8b7cf633}
+.print{scroll-snap-type:none}.print .slide{width:1440px;height:810px;min-height:0;break-after:page}
+@page{size:1440px 810px;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
